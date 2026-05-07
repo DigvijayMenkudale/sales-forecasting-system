@@ -1,0 +1,5 @@
+model_name,rmse,mae,model_path
+XGBoost,23902856.39042297,14339971.999337748,models/xgb_model.pkl
+SARIMA,197437797.794503,146862396.29657912,models/sarima_model.pkl
+LSTM,199915219.5627678,126037846.0836524,models/lstm_model.h5
+Prophet,264887677.4724746,232482501.06326085,models/prophet_model.pkl
